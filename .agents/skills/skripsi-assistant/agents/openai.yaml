@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skripsi Assistant"
+  short_description: "Pendamping kritis untuk proses penyusunan skripsi"
+  default_prompt: "Gunakan skripsi-assistant untuk meninjau atau membantu pekerjaan skripsi saya secara kritis dan bertanggung jawab."
+policy:
+  allow_implicit_invocation: true
